@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "ec2",
+  "owner": "itsmostafa",
+  "repo": "aws-agent-skills",
+  "path": "skills/ec2",
+  "branch": "main",
+  "sha": "60fd17e7bf14d4dacb9396dc91e1f6c229e9ee02",
+  "source": "manual"
+}
